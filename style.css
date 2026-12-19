@@ -1,0 +1,85 @@
+/* The app's own look: one serif for headings, small clean print, ink on paper. */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/CormorantGaramond_500Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Jost';
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/Jost_400Regular.woff2') format('woff2');
+}
+
+:root {
+  color-scheme: light;
+  --paper: #faf8f6;
+  --ink: #171514;
+  --quiet: #6e6963;
+  --rule: #ddd8d2;
+}
+
+body {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: clamp(2.75rem, 9vw, 6rem) 1.75rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 Jost, 'Century Gothic', sans-serif;
+  text-wrap: pretty;
+}
+
+h1,
+h2 {
+  font-family: 'Cormorant Garamond', Garamond, serif;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.75rem, 9vw, 4rem);
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 3rem 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+ul {
+  padding-left: 1.1rem;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.small {
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+}
+
+.nb {
+  white-space: nowrap;
+}
