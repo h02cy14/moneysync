@@ -25,13 +25,27 @@
 
       <h2>A payment is missing</h2>
       <p>
-        MoneySync reads what your bank or <span class="nb">e-wallet</span> app shows as a notification. Check that the app’s own notifications are
-        turned on. Then check MoneySync’s access in Android’s Settings, under Apps, Special app access, Notification access.
+        MoneySync reads what your bank or <span class="nb">e-wallet</span> app shows as a notification, so check that the app’s own
+        notifications are turned on. On Android, then check MoneySync’s access in Settings, under Apps, Special app access,
+        Notification access. On iPhone, open your shortcut in Apple’s Shortcuts app and check that the app is in its list. If it
+        is, restart the iPhone once.
       </p>
+
+      <h2>Setting it up on iPhone</h2>
+      <p>It needs iOS 27. Open MoneySync and tap Open Shortcuts, which starts a new shortcut. Then:</p>
+      <ol>
+        <li>Tap Edit, then Automation, and choose Notification.</li>
+        <li>Tap App and pick your bank. Add your other banks and <span class="nb">e-wallets</span> with +.</li>
+        <li>Search for Record Alert and tap it.</li>
+        <li>
+          Tap Alert, then Select Variable, and choose Notification. Do the same for App, then tap it again and choose App.
+        </li>
+      </ol>
+      <p>From the next payment on, alerts are recorded by themselves.</p>
 
       <h2>It stops recording after a while</h2>
       <p>
-        Some phones stop apps that run in the background. Open MoneySync’s App info, go to Battery usage, and allow background
+        Some Android phones stop apps that run in the background. Open MoneySync’s App info, go to Battery usage, and allow background
         activity.
       </p>
 
@@ -40,8 +54,8 @@
 
       <h2>Which apps it reads</h2>
       <p>
-        Maybank (MAE), CIMB, RHB, Hong Leong, AmBank, OCBC, GXBank, Touch ’n Go eWallet, Boost, Grab, Shopee, BigPay and Setel,
-        in Malaysia.
+        On Android: Maybank (MAE), CIMB, RHB, Hong Leong, AmBank, OCBC, GXBank, Touch ’n Go eWallet, Boost, Grab, Shopee, BigPay
+        and Setel, in Malaysia. On iPhone: the apps you pick. Amounts are read in ringgit.
       </p>
     </main>
     <footer class="small">
